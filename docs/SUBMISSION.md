@@ -16,9 +16,8 @@
   startup), Best Ghost of Kiroween Past (did not register in 2025).
 - **GitHub (public):** https://github.com/darendrarp/revenant-kiroween
 - **Live app:** https://revenant-kiroween.vercel.app
-- **Demo video:** _(YouTube link — record from
-  [`DEMO_VIDEO_SCRIPT.md`](DEMO_VIDEO_SCRIPT.md), upload as public, paste the
-  link here)_
+- **Demo video:** https://youtu.be/kvJYH711d0c (public, 86 s, uploaded
+  2 Dec 2026 on the entrant's channel)
 - **Built with:** Kiro (spec-driven workflow — see "Kiro usage" below),
   Internet Archive Wayback Machine API, Vercel, vanilla JS, Node.js
 
@@ -126,8 +125,8 @@ the Kiroween 2026 hackathon. Publish on any public third-party blog platform
 - [x] Live app URL, no login required
 - [x] README with run instructions; `npm test` green (19/19)
 - [x] Kiro write-up (honest, see above)
-- [ ] Demo video recorded + uploaded to YouTube (public, <3 min) — needs the
-      entrant (script: `DEMO_VIDEO_SCRIPT.md`)
+- [x] Demo video recorded + uploaded to YouTube (public, <3 min):
+      https://youtu.be/kvJYH711d0c
 - [ ] Devpost registration + submission form — needs the entrant
 - [ ] (Optional) Kiro credit request form — needs the entrant's Kiro user ID;
       deadline 1 Dec 2026, 12:00 PM PT
