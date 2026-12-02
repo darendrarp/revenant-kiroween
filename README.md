@@ -5,8 +5,7 @@
 > Wayback Machine, and brings the page back — tombstone, life story, and all.
 
 🔗 **Live app:** https://revenant-kiroween.vercel.app
-📺 **Demo video:** _(link added when the video is uploaded — see
-[`docs/DEMO_VIDEO_SCRIPT.md`](docs/DEMO_VIDEO_SCRIPT.md))_
+📺 **Demo video:** https://youtu.be/kvJYH711d0c
 
 38% of the web pages that existed in 2013 are already gone. Link rot eats
 citations, bookmarks, and personal history a little every day. REVENANT is the
